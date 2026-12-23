@@ -1,5 +1,7 @@
 # vmm-stargazing
 
+> **Archived.** Made for the September 2026 race and no longer updated. The site stays online.
+
 Night sky along the VMM 100 — look up from the Hoàng Liên Sơn, make a memory, think bigger.
 
 Pre-computed notes for Vietnam Mountain Marathon 100 Miles 2026 (Sa Pa): planets, moon, constellations, and DSM ridge vs stars at the **best stargazing places** on the course. Not a live planetarium.
